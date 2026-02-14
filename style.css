@@ -1,0 +1,4 @@
+
+body{background:url('imagem2.jpg') no-repeat center/cover;color:gold;font-family:'Great Vibes',cursive;text-align:center}
+#contador div{display:inline-block;border:2px solid gold;padding:10px;margin:5px}
+.anim{width:120px;margin-top:20px}
